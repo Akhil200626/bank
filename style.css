@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    background: linear-gradient(135deg, #0043ff, #00d4ff);
+    color: white;
+}
+
+.container {
+    width: 400px;
+    margin: 80px auto;
+    text-align: center;
+}
+
+.title {
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.card {
+    padding: 25px;
+    margin-top: 20px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+.actions button {
+    margin: 10px;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    background: white;
+    color: #0043ff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.actions button:hover {
+    background: #cce0ff;
+}
